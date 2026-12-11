@@ -4,6 +4,15 @@
   "private": true,
   "description": "Evangelion skin for DeepSeek Harness Desktop: an Original orange-on-black dark scheme and a DeepSeek-blue-on-white light scheme, with a tactical status bar, scanline texture and a hex-field empty state.",
   "license": "MIT",
+  "author": "LEO WONG",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aliasmaya/dsh-eva-theme.git"
+  },
+  "homepage": "https://github.com/aliasmaya/dsh-eva-theme#readme",
+  "bugs": {
+    "url": "https://github.com/aliasmaya/dsh-eva-theme/issues"
+  },
   "type": "module",
   "main": "./index.js",
   "icon": "icon.svg",
