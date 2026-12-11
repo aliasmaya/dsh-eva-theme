@@ -306,6 +306,9 @@ window.__ModuleLoader__.load({
       '--eva-panel': p('#0b0607', '#ffffff'),
       '--eva-grid': p('rgba(240, 135, 36, 0.3)', 'rgba(77, 107, 254, 0.26)'),
       '--eva-selection': p('rgba(240, 135, 36, 0.3)', 'rgba(77, 107, 254, 0.18)'),
+      '--eva-edge': p('#ff9d3f', '#4d6bfe'),
+      '--eva-edge-glow': p('rgba(255, 157, 63, 0.28)', 'rgba(77, 107, 254, 0.2)'),
+      '--eva-edge-soft': p('rgba(255, 157, 63, 0.16)', 'rgba(77, 107, 254, 0.12)'),
     })
 
     /**
@@ -361,6 +364,24 @@ html[data-eva-skin][data-eva-scanlines='on']::after {
   background-image:
     repeating-linear-gradient(to bottom, var(--eva-scan) 0 1px, transparent 1px 3px),
     radial-gradient(120% 88% at 50% 0%, transparent 46%, var(--eva-vignette) 100%);
+}
+
+/* Composer card: the neutral 0.5px elevation hairline becomes a bright EVA
+   edge with a matching halo; focus adds a soft outer band. */
+html[data-eva-skin] [data-composer-card] {
+  --dsw-elevation-stroke-color: var(--eva-edge);
+  box-shadow:
+    var(--dsw-elevation-soft),
+    0 0 0 1px var(--eva-edge),
+    0 0 18px var(--eva-edge-glow);
+  transition: box-shadow 0.18s ease;
+}
+html[data-eva-skin] [data-composer-card]:focus-within {
+  box-shadow:
+    var(--dsw-elevation-soft),
+    0 0 0 1px var(--eva-edge),
+    0 0 0 3px var(--eva-edge-soft),
+    0 0 22px var(--eva-edge-glow);
 }
 
 /* ---------------------------------------------------------------- settings row */

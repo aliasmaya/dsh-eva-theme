@@ -1,5 +1,7 @@
 # dsh-eva-theme
 
+[![npm version](https://img.shields.io/npm/v/dsh-eva-theme.svg)](https://www.npmjs.com/package/dsh-eva-theme)
+
 新世纪福音战士风格的 DeepSeek Harness 桌面版皮肤。深色为 **Original**（EVA-UI 1995 放送质感的橙黑），浅色为 **Sync**（DeepSeek 鲸鱼蓝配白）。整机换肤只走宿主主题令牌，不替换、不重排任何宿主组件。
 
 ![Original 橙黑与 Sync 鲸蓝白两套配色预览](docs/preview.svg)
@@ -24,7 +26,7 @@
 
 ## 功能
 
-1. **整机换肤**：通过 `ctx.theme.overrideTokens` 覆盖约 150 个 `--dsw-*` 令牌（背景、边框、文字、按钮、菜单、代码块、diff、滚动条、状态色、侧边栏等），并把圆角令牌整体收紧为 EVA 式的直角几何。
+1. **整机换肤**：通过 `ctx.theme.overrideTokens` 覆盖约 150 个 `--dsw-*` 令牌，并把输入框描边换成亮橙（深色）/ 亮蓝（浅色）加同色柔光（背景、边框、文字、按钮、菜单、代码块、diff、滚动条、状态色、侧边栏等），并把圆角令牌整体收紧为 EVA 式的直角几何。
 2. **战术状态条**（输入框下方）：`EVA-01 / ORIGINAL` 或 `EVA-00 / SYNC` 标识、同调率条、活動限界 5 分钟倒计时与三枚六角指示。纯装饰，`aria-hidden`，可在设置中关闭。
 3. **扫描线纹理**：全屏 1px CRT 细纹 + 边缘暗角，深色更明显，挂在 `html::after` 上且 `pointer-events: none`，尊重 `prefers-reduced-motion`。
 4. **六角场空状态**：空白会话时在视口中央叠一层 HUD（六角栅格、旋转虚线准星、四角括号、`六角場 / HEX FIELD` 标签），`pointer-events: none`，不影响会话布局与滚动。
