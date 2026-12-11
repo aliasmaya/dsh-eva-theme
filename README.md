@@ -34,19 +34,24 @@
 
 ## 安装
 
-把本目录作为本地插件包安装：
+**从 npm 获取（推荐）**：打开 Harness 的 **插件** 页面，选择 **添加插件**，填入包名
 
-1. 打开 Harness 的 **插件** 页面。
-2. 选择 **添加插件**，指向本目录（包含 `package.json` 的目录）。
-3. 启用后界面即时换肤；战术状态条与六角场在会话中显示。
-
-从 GitHub 获取：
-
-```sh
-git clone https://github.com/aliasmaya/dsh-eva-theme.git
+```
+dsh-eva-theme
 ```
 
-然后按上面三步指向克隆下来的目录。插件依赖 `@deepseek-ai/schemastery`，首次使用前在该目录执行一次 `pnpm install`。
+**从本地目录获取**：
+
+1. 克隆仓库并安装依赖：
+
+   ```sh
+   git clone https://github.com/aliasmaya/dsh-eva-theme.git
+   cd dsh-eva-theme
+   pnpm install   # Host 半部分依赖 @deepseek-ai/schemastery
+   ```
+
+2. 在 **插件** 页面选择 **添加插件**，指向该目录。
+3. 启用后界面即时换肤；战术状态条与六角场在会话中显示。
 
 安装后在 `设置 › 通用` 找到「EVA 皮肤」行；「深色 / 浅色」仍在 `设置 › 通用 › 外观` 中切换。
 
