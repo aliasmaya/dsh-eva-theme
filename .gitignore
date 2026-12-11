@@ -1,0 +1,8 @@
+# dependencies (installed by pnpm for the local plugin link)
+node_modules/
+
+# macOS
+.DS_Store
+
+# logs
+*.log

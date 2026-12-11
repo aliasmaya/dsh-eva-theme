@@ -1,0 +1,7 @@
+# dsh-eva-theme — loader row for the skin bundle.
+# The row id doubles as the ConfigForms entry id the browser half reads for
+# its persisted options (enabled / status bar / scanlines / hex field).
+- insert:
+    - id: dsh-eva-theme
+      name: 'dsh-eva-theme'
+      config: {}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+  <!-- Dark: Original amber on near-black -->
+  <rect x="34" y="38" width="272" height="224" rx="3" fill="#0A0607" stroke="#F08724" stroke-opacity="0.72"/>
+  <path d="M34 74h272" stroke="#F08724" stroke-opacity="0.28"/>
+  <rect x="50" y="50" width="34" height="6" rx="1" fill="#F08724" fill-opacity="0.9"/>
+  <rect x="92" y="50" width="58" height="6" rx="1" fill="#F4E8DC" fill-opacity="0.34"/>
+  <rect x="50" y="92" width="150" height="3" rx="1" fill="#F08724"/>
+  <rect x="50" y="102" width="96" height="3" rx="1" fill="#5EE39B"/>
+  <rect x="50" y="112" width="56" height="3" rx="1" fill="#E31C18"/>
+  <g stroke="#F08724" stroke-opacity="0.42">
+    <path d="M92 156 110 166.4v20.8L92 197.6 74 187.2v-20.8Z"/>
+    <path d="M138 156 156 166.4v20.8L138 197.6 120 187.2v-20.8Z"/>
+    <path d="M184 156 202 166.4v20.8L184 197.6 166 187.2v-20.8Z"/>
+  </g>
+  <path d="M92 156 110 166.4v20.8L92 197.6 74 187.2v-20.8Z" fill="#F08724" fill-opacity="0.16" stroke="#F08724"/>
+  <path d="M50 216h240" stroke="#F08724" stroke-opacity="0.2"/>
+  <rect x="50" y="230" width="118" height="4" rx="1" fill="#F08724" fill-opacity="0.85"/>
+  <rect x="118" y="230" width="50" height="4" rx="1" fill="#0A0607" fill-opacity="0.6"/>
+  <path d="M50 230h118" stroke="#F08724"/>
+  <rect x="222" y="226" width="34" height="12" rx="1" stroke="#F08724" stroke-opacity="0.5"/>
+  <circle cx="229" cy="232" r="1.6" fill="#5EE39B"/>
+  <circle cx="235" cy="232" r="1.6" fill="#F08724"/>
+  <circle cx="241" cy="232" r="1.6" fill="#E31C18"/>
+
+  <!-- Light: DeepSeek whale blue on white -->
+  <rect x="334" y="38" width="272" height="224" rx="3" fill="#FFFFFF" stroke="#4D6BFE" stroke-opacity="0.6"/>
+  <path d="M334 74h272" stroke="#4D6BFE" stroke-opacity="0.2"/>
+  <rect x="350" y="50" width="34" height="6" rx="1" fill="#4D6BFE"/>
+  <rect x="392" y="50" width="58" height="6" rx="1" fill="#0B1226" fill-opacity="0.26"/>
+  <rect x="350" y="92" width="150" height="3" rx="1" fill="#4D6BFE"/>
+  <rect x="350" y="102" width="96" height="3" rx="1" fill="#0F9D6B"/>
+  <rect x="350" y="112" width="56" height="3" rx="1" fill="#D92D20"/>
+  <g stroke="#4D6BFE" stroke-opacity="0.34">
+    <path d="M392 156 410 166.4v20.8L392 197.6 374 187.2v-20.8Z"/>
+    <path d="M438 156 456 166.4v20.8L438 197.6 420 187.2v-20.8Z"/>
+    <path d="M484 156 502 166.4v20.8L484 197.6 466 187.2v-20.8Z"/>
+  </g>
+  <path d="M392 156 410 166.4v20.8L392 197.6 374 187.2v-20.8Z" fill="#4D6BFE" fill-opacity="0.12" stroke="#4D6BFE"/>
+  <path d="M350 216h240" stroke="#4D6BFE" stroke-opacity="0.14"/>
+  <rect x="350" y="230" width="118" height="4" rx="1" fill="#4D6BFE" fill-opacity="0.85"/>
+  <rect x="418" y="230" width="50" height="4" rx="1" fill="#FFFFFF" fill-opacity="0.6"/>
+  <rect x="522" y="226" width="34" height="12" rx="1" stroke="#4D6BFE" stroke-opacity="0.4"/>
+  <circle cx="529" cy="232" r="1.6" fill="#0F9D6B"/>
+  <circle cx="535" cy="232" r="1.6" fill="#4D6BFE"/>
+  <circle cx="541" cy="232" r="1.6" fill="#D92D20"/>
+
+  <!-- Split divider -->
+  <path d="M320 62v176" stroke="#8A8F9B" stroke-opacity="0.5" stroke-dasharray="3 5"/>
+  <path d="M306 150h28" stroke="#8A8F9B" stroke-opacity="0.5"/>
+  <circle cx="320" cy="150" r="3.4" fill="#8A8F9B" fill-opacity="0.6"/>
+</svg>

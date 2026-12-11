@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "EVA skin",
+    "description": "Evangelion skin for the Harness Desktop UI. Dark follows the Original EVA-UI palette (amber on near-black); light follows a DeepSeek-whale-blue-on-white palette. It restyles the whole application through theme tokens, follows the host light/dark preference, and adds a tactical status bar below the composer, a scanline texture and a hex-field empty state. Options live under Settings › General › EVA skin; the dark/light choice is the standard Appearance setting (its cards pin a scheme). Display fonts load from Google Fonts, with system fallbacks offline. Use it instead of other token-overriding theme plugins.",
+    "detail": "docs/DETAIL.md"
+  }
+}
