@@ -2,6 +2,8 @@
 
 新世纪福音战士风格的 DeepSeek Harness 桌面版皮肤。深色为 **Original**（EVA-UI 1995 放送质感的橙黑），浅色为 **Sync**（DeepSeek 鲸鱼蓝配白）。整机换肤只走宿主主题令牌，不替换、不重排任何宿主组件。
 
+![Original 橙黑与 Sync 鲸蓝白两套配色预览](docs/preview.svg)
+
 - 适用：DeepSeek Harness Desktop（`dsh` ≥ 0.2.2-rc.3）
 - 技术：React 客户端插件；视觉语言与令牌来自 [Evangelion UI](https://www.ff.bio/ui/evangelion)（MIT）
 - 许可：MIT（字体为 OFL，见 `THIRD_PARTY_NOTICES.md`）
@@ -37,6 +39,14 @@
 1. 打开 Harness 的 **插件** 页面。
 2. 选择 **添加插件**，指向本目录（包含 `package.json` 的目录）。
 3. 启用后界面即时换肤；战术状态条与六角场在会话中显示。
+
+从 GitHub 获取：
+
+```sh
+git clone https://github.com/aliasmaya/dsh-eva-theme.git
+```
+
+然后按上面三步指向克隆下来的目录。插件依赖 `@deepseek-ai/schemastery`，首次使用前在该目录执行一次 `pnpm install`。
 
 安装后在 `设置 › 通用` 找到「EVA 皮肤」行；「深色 / 浅色」仍在 `设置 › 通用 › 外观` 中切换。
 
