@@ -304,7 +304,10 @@ window.__ModuleLoader__.load({
       '--eva-line-soft': p('rgba(240, 135, 36, 0.14)', 'rgba(77, 107, 254, 0.14)'),
       '--eva-glow': p('0 0 12px rgba(240, 135, 36, 0.42)', '0 0 0 1px rgba(77, 107, 254, 0.22)'),
       '--eva-panel': p('#0b0607', '#ffffff'),
-      '--eva-grid': p('rgba(240, 135, 36, 0.3)', 'rgba(77, 107, 254, 0.26)'),
+      '--eva-grid': p('rgba(240, 135, 36, 0.55)', 'rgba(77, 107, 254, 0.5)'),
+      '--eva-line-strong': p('rgba(240, 135, 36, 0.6)', 'rgba(77, 107, 254, 0.5)'),
+      '--eva-whale-ink': p('#f08724', '#4d6bfe'),
+      '--eva-whale-opacity': p('0.45', '0.34'),
       '--eva-selection': p('rgba(240, 135, 36, 0.3)', 'rgba(77, 107, 254, 0.18)'),
       '--eva-edge': p('#ff9d3f', '#4d6bfe'),
       '--eva-edge-glow': p('rgba(255, 157, 63, 0.28)', 'rgba(77, 107, 254, 0.2)'),
@@ -382,6 +385,15 @@ html[data-eva-skin] [data-composer-card]:focus-within {
     0 0 0 1px var(--eva-edge),
     0 0 0 3px var(--eva-edge-soft),
     0 0 22px var(--eva-edge-glow);
+}
+
+/* Blank-home whale (brand plugin canvas): the host paints it at 0.18 opacity in
+   a greyscale secondary ink; the skin gives it the scheme accent at a readable
+   weight so the click easter egg is visible. */
+html[data-eva-skin] [data-home-whale] {
+  opacity: var(--eva-whale-opacity);
+  color: var(--eva-whale-ink);
+  filter: none;
 }
 
 /* ---------------------------------------------------------------- settings row */
@@ -606,15 +618,15 @@ html[data-eva-skin] [data-composer-card]:focus-within {
   z-index: 0;
   overflow: hidden;
   pointer-events: none;
-  -webkit-mask-image: radial-gradient(58% 56% at 50% 44%, rgba(0, 0, 0, 0.06) 0%, rgba(0, 0, 0, 0.5) 34%, #000 68%, transparent 100%);
-  mask-image: radial-gradient(58% 56% at 50% 44%, rgba(0, 0, 0, 0.06) 0%, rgba(0, 0, 0, 0.5) 34%, #000 68%, transparent 100%);
-  opacity: 0.85;
+  -webkit-mask-image: radial-gradient(58% 56% at 50% 44%, rgba(0, 0, 0, 0.18) 0%, rgba(0, 0, 0, 0.72) 30%, #000 66%, transparent 100%);
+  mask-image: radial-gradient(58% 56% at 50% 44%, rgba(0, 0, 0, 0.18) 0%, rgba(0, 0, 0, 0.72) 30%, #000 66%, transparent 100%);
+  opacity: 1;
 }
 .dsh-eva-hexfield-grid {
   position: absolute;
   inset: -20%;
   background-color: var(--eva-grid);
-  opacity: 0.32;
+  opacity: 0.72;
   -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='52' viewBox='0 0 46 52'%3E%3Cpath d='M23 1.5 44 13.5v26L23 51.5 2 39.5v-26Z' fill='none' stroke='%23ffffff' stroke-width='1'/%3E%3C/svg%3E");
   mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='52' viewBox='0 0 46 52'%3E%3Cpath d='M23 1.5 44 13.5v26L23 51.5 2 39.5v-26Z' fill='none' stroke='%23ffffff' stroke-width='1'/%3E%3C/svg%3E");
   -webkit-mask-size: 46px 52px;
@@ -629,7 +641,7 @@ html[data-eva-skin] [data-composer-card]:focus-within {
   width: min(52vw, 520px);
   aspect-ratio: 1;
   transform: translate(-50%, -50%);
-  border: 1px dashed var(--eva-line-soft);
+  border: 1px dashed var(--eva-line-strong);
   border-radius: 50%;
   corner-shape: round;
   animation: dsh-eva-spin 90s linear infinite;
@@ -638,7 +650,7 @@ html[data-eva-skin] [data-composer-card]:focus-within {
   content: '';
   position: absolute;
   inset: 17%;
-  border: 1px solid var(--eva-line-soft);
+  border: 1px solid var(--eva-line);
   border-radius: 50%;
   corner-shape: round;
 }
@@ -646,24 +658,24 @@ html[data-eva-skin] [data-composer-card]:focus-within {
   content: '';
   position: absolute;
   inset: 44%;
-  border: 1px solid var(--eva-line);
+  border: 1px solid var(--eva-line-strong);
   border-radius: 50%;
   corner-shape: round;
-  background: color-mix(in srgb, var(--eva-accent) 10%, transparent);
+  background: color-mix(in srgb, var(--eva-accent) 16%, transparent);
 }
 .dsh-eva-hexfield-brackets {
   position: absolute;
   inset: 36px;
-  opacity: 0.7;
+  opacity: 1;
   background-image:
-    linear-gradient(var(--eva-line), var(--eva-line)),
-    linear-gradient(var(--eva-line), var(--eva-line)),
-    linear-gradient(var(--eva-line), var(--eva-line)),
-    linear-gradient(var(--eva-line), var(--eva-line)),
-    linear-gradient(var(--eva-line), var(--eva-line)),
-    linear-gradient(var(--eva-line), var(--eva-line)),
-    linear-gradient(var(--eva-line), var(--eva-line)),
-    linear-gradient(var(--eva-line), var(--eva-line));
+    linear-gradient(var(--eva-line-strong), var(--eva-line-strong)),
+    linear-gradient(var(--eva-line-strong), var(--eva-line-strong)),
+    linear-gradient(var(--eva-line-strong), var(--eva-line-strong)),
+    linear-gradient(var(--eva-line-strong), var(--eva-line-strong)),
+    linear-gradient(var(--eva-line-strong), var(--eva-line-strong)),
+    linear-gradient(var(--eva-line-strong), var(--eva-line-strong)),
+    linear-gradient(var(--eva-line-strong), var(--eva-line-strong)),
+    linear-gradient(var(--eva-line-strong), var(--eva-line-strong));
   background-repeat: no-repeat;
   background-size: 28px 1px, 1px 28px, 28px 1px, 1px 28px, 28px 1px, 1px 28px, 28px 1px, 1px 28px;
   background-position: left top, left top, right top, right top, left bottom, left bottom, right bottom, right bottom;
@@ -674,11 +686,11 @@ html[data-eva-skin] [data-composer-card]:focus-within {
   bottom: 12%;
   transform: translateX(-50%);
   font-family: var(--eva-font-mono);
-  font-size: 10px;
-  letter-spacing: 0.28em;
+  font-size: 11px;
+  letter-spacing: 0.3em;
   text-transform: uppercase;
   white-space: nowrap;
-  color: var(--eva-line);
+  color: var(--eva-line-strong);
 }
 
 @keyframes dsh-eva-spin {
