@@ -1,1 +1,1 @@
-![Two Harness-style panels side by side: left is the dark Original scheme in amber on near-black with a status strip and hex markers, right is the light Sync scheme in DeepSeek whale blue on white, separated by a dashed split line](preview.svg)
+![Dark theme above and light theme below: the Harness UI restyled with the EVA skin, showing the tactical status bar and the hex-field empty state](preview.png)
